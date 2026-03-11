@@ -1,8 +1,6 @@
 # Arquitectura-de-datos
 Dwh con las siguientes herramientas: Ingesta (Airbyte), transformación (DBT), Orquestación (Airflow), dwh (GCP) 
 
-Aquí tienes el código exacto en formato **Markdown** listo para copiar y pegar en tu archivo `README.md` de GitHub. He optimizado los bloques de código y la estructura para que se vea profesional.
-
 ```markdown
 # 🚀 Arquitectura de Datos: Ingesta, Transformación y Orquestación
 
